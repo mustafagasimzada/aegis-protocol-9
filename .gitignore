@@ -1,0 +1,5 @@
+__pycache__/
+cic_out/
+cic_*.zip
+*.pcap
+*.pcapng
